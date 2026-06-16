@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(git -C \"c:/Users/Safal/Desktop/Minorproject/ARTEMIS\" ls-files)",
-      "Bash(rm -rf \"c:/Users/Safal/Desktop/Minorproject/frontend/src\")",
-      "Bash(cp -r \"c:/Users/Safal/Desktop/Minorproject/frontend/artemis-app/src\" \"c:/Users/Safal/Desktop/Minorproject/frontend/src\")"
-    ]
-  }
-}
