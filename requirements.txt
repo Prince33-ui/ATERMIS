@@ -1,0 +1,7 @@
+langchain==0.2.16
+langchain-community==0.2.16
+faiss-cpu==1.8.0
+sentence-transformers==3.0.1
+pandas==2.2.2
+ollama==0.2.1
+streamlit==1.58.0
