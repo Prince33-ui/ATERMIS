@@ -35,7 +35,7 @@ function Hero() {
           <span className="eyebrow">
             <span className="dot"></span>
             <span className="label" style={{ color: 'var(--teal-deep)' }}>
-              A college capstone project
+              artemis ai based health assistant
             </span>
           </span>
 
@@ -44,9 +44,6 @@ function Hero() {
           </h1>
 
           <p className="lede">
-            Artemis brings an AI symptom checker, lab report analysis, period
-            tracking, first-aid guidance, and mental health tools into one
-            app — designed around how people actually seek care.
           </p>
 
           <div className="hero-actions">
@@ -63,7 +60,7 @@ function Hero() {
 
           <div className="hero-stats">
             <div>
-              <div className="stat-num">6</div>
+              <div className="stat-num">4</div>
               <div className="stat-label">Health tools, one app</div>
             </div>
             <div>

@@ -583,3 +583,279 @@ footer {
   margin-top: 28px;
   text-align: center;
 }
+
+/* ---------- LOGIN ---------- */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 44px 40px;
+  box-shadow: 0 20px 60px -16px rgba(28, 43, 42, 0.12);
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.login-brand-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.login-header {
+  margin-bottom: 28px;
+}
+
+.login-title {
+  font-size: 1.6rem;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.login-sub {
+  font-size: 0.92rem;
+  color: var(--sage);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.login-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.login-field input {
+  padding: 12px 16px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--bg);
+  outline: none;
+  transition: border-color 0.2s ease;
+  font-family: inherit;
+}
+
+.login-field input:focus {
+  border-color: var(--teal);
+}
+
+.login-field input::placeholder {
+  color: var(--sage);
+}
+
+.login-btn {
+  margin-top: 6px;
+  justify-content: center;
+  width: 100%;
+}
+
+.login-footer-text {
+  margin-top: 22px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--sage);
+}
+
+.login-footer-text a {
+  color: var(--teal-deep);
+  font-weight: 600;
+}
+
+.login-footer-text a:hover {
+  text-decoration: underline;
+}
+
+.login-location-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.login-location-row input {
+  flex: 1;
+}
+
+.login-loc-btn {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--teal-deep);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.login-loc-btn:hover:not(:disabled) {
+  border-color: var(--teal);
+  background: #edf5f4;
+}
+
+.login-loc-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-loc-spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--line);
+  border-top-color: var(--teal-deep);
+  border-radius: 50%;
+  animation: loc-spin 0.7s linear infinite;
+}
+
+@keyframes loc-spin {
+  to { transform: rotate(360deg); }
+}
+
+.login-loc-msg {
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+.login-loc-error {
+  color: #c0392b;
+}
+
+.login-loc-success {
+  color: var(--teal-deep);
+}
+
+/* ---------- WELCOME SCREEN ---------- */
+.welcome-screen {
+  min-height: 100vh;
+  background: linear-gradient(160deg, var(--teal) 0%, var(--teal-deep) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 40px 24px;
+}
+
+.welcome-bg-circles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.welcome-bg-circles span {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.wc1 {
+  width: 520px;
+  height: 520px;
+  top: -160px;
+  right: -120px;
+}
+
+.wc2 {
+  width: 360px;
+  height: 360px;
+  bottom: -100px;
+  left: -80px;
+}
+
+.wc3 {
+  width: 200px;
+  height: 200px;
+  top: 40%;
+  left: 55%;
+  background: rgba(255, 255, 255, 0.04) !important;
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.welcome-logo {
+  margin-bottom: 28px;
+}
+
+.welcome-label {
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 10px;
+}
+
+.welcome-title {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(3rem, 8vw, 5rem);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.welcome-tagline {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.65;
+  max-width: 380px;
+  margin-bottom: 44px;
+}
+
+.welcome-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  color: var(--teal-deep);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 16px 32px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-family: inherit;
+}
+
+.welcome-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 22px 48px -10px rgba(0, 0, 0, 0.32);
+}
