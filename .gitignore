@@ -2,7 +2,6 @@
 __pycache__/
 *.py[oc]
 *.log
-chat_history.json
 build/
 dist/
 wheels/
@@ -10,3 +9,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Runtime artifacts
+chat_history.json
+
+# IDE / OS
+.vscode/settings.json
+.idea/
+*.DS_Store

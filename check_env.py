@@ -2,7 +2,6 @@ import importlib
 import json
 import os
 import shutil
-import socket
 import subprocess
 import sys
 import urllib.error
@@ -22,7 +21,6 @@ REQUIRED_DATA_FILES = [
     "Testing.csv",
 ]
 REQUIRED_IMPORTS = {
-    "streamlit": "streamlit",
     "langchain": "langchain",
     "langchain_community": "langchain-community",
     "langchain_core": "langchain-core",
@@ -103,19 +101,6 @@ def check_environment_variables():
     else:
         ok(f"OLLAMA_HOST resolved to {ollama_host}")
 
-    streamlit_port = os.getenv("STREAMLIT_SERVER_PORT")
-    if streamlit_port:
-        try:
-            port = int(streamlit_port)
-            if 1 <= port <= 65535:
-                ok(f"STREAMLIT_SERVER_PORT is valid ({port})")
-            else:
-                fail("STREAMLIT_SERVER_PORT must be between 1 and 65535")
-        except ValueError:
-            fail("STREAMLIT_SERVER_PORT must be an integer")
-    else:
-        ok("STREAMLIT_SERVER_PORT is not set; Streamlit config/default will be used")
-
     for var_name in ("HF_HOME", "SENTENCE_TRANSFORMERS_HOME"):
         value = os.getenv(var_name)
         if not value:
@@ -126,15 +111,6 @@ def check_environment_variables():
             ok(f"{var_name} points to an existing path: {path}")
         else:
             warn(f"{var_name} is set but the path does not exist yet: {path}")
-
-
-def check_port(host="127.0.0.1", port=8501):
-    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
-        sock.settimeout(1)
-        if sock.connect_ex((host, port)) == 0:
-            warn(f"Port {port} is already in use; Streamlit may already be running")
-        else:
-            ok(f"Port {port} is available")
 
 
 def check_ollama():
@@ -203,7 +179,6 @@ def main():
     check_imports()
     check_files()
     check_environment_variables()
-    check_port()
     check_ollama()
     check_commands()
 

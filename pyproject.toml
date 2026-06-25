@@ -11,5 +11,4 @@ dependencies = [
     "ollama==0.2.1",
     "pandas==2.2.2",
     "sentence-transformers==3.0.1",
-    "streamlit==1.58.0",
 ]

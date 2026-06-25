@@ -21,7 +21,7 @@ from env_guard import print_dependency_error
 
 try:
     from langchain_community.vectorstores import FAISS
-    from langchain_community.embeddings import HuggingFaceEmbeddings
+    from langchain_huggingface import HuggingFaceEmbeddings
     from langchain_community.llms import Ollama
     from langchain_core.prompts import PromptTemplate
     from langchain_core.runnables import RunnablePassthrough
