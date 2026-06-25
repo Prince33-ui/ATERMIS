@@ -39,23 +39,6 @@ const FEATURES = [
     ),
   },
   {
-    title: 'Mental Health Tools',
-    desc: 'Track your mood, improve sleep, chat with a supportive AI, and build positive habits through daily activities.',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none">
-        <path d="M12 21s-7-4.5-7-10.5A4.5 4.5 0 0 1 12 6a4.5 4.5 0 0 1 7 4.5C19 16.5 12 21 12 21z" stroke="currentColor" strokeWidth="1.6" />
-      </svg>
-    ),
-  },
-  {
-    title: 'Cycle Guidance',
-    desc: 'Detailed guidance on each of the 4 menstrual cycle phases with food, exercise, and lifestyle recommendations.',
-    icon: (
-      <svg viewBox="0 0 24 24" fill="none">
-        <path d="M3 12a9 9 0 1 0 9-9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-        <path d="M3 12l3-3M3 12l3 3" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-      </svg>
-    ),
   },
 ];
 
@@ -65,7 +48,7 @@ function Features() {
       <div className="wrap">
         <div className="features-head">
           <span className="label">Comprehensive Health Features</span>
-          <h2 style={{ marginTop: 14 }}>Six tools. One pocket health assistant.</h2>
+          <h2 style={{ marginTop: 14 }}>four  tools. One pocket health assistant.</h2>
           <p>Artemis offers a complete suite of health tools, designed for real-world use as a working prototype.</p>
         </div>
 

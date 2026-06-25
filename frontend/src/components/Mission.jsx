@@ -5,7 +5,7 @@ function Mission() {
         <div>
           <span className="label">Our Mission</span>
           <h2 style={{ marginTop: 14 }}>
-            Health tools that understand where you live.
+            To build an AI chatbot that analyzes user symptoms and predicts diseases using machine learning, achieving at least 85% accuracy on validation datasets.
           </h2>
         </div>
 
@@ -29,7 +29,7 @@ function Mission() {
               <path d="M12 2L3 7v6c0 5 4 8 9 9 5-1 9-4 9-9V7l-9-5z" stroke="#1E5F56" strokeWidth="1.6" />
             </svg>
             <div>
-              <div className="mf-title">Built as a capstone project</div>
+              <div className="mf-title">Built as a artemis</div>
               <div className="mf-sub">Designed, researched, and engineered end to end</div>
             </div>
           </div>
