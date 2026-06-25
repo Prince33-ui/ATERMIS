@@ -19,7 +19,7 @@ function Footer() {
           </div>
         </div>
         <div className="footer-copy">
-          A college project — Artemis, your pocket health assistant.
+         — Artemis, your pocket health assistant.
         </div>
       </div>
     </footer>
