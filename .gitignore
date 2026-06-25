@@ -26,3 +26,22 @@ Thumbs.db
 .idea/
 *.suo
 *.sw?
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.log
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Runtime artifacts
+chat_history.json
+
+# IDE / OS
+.vscode/settings.json
+.idea/
+*.DS_Store
